@@ -20,4 +20,4 @@ bindkey -s ^f "tmux-sessionizer\n"
 
 bindkey -s ^w "wallpaper-changer\n"
 
-. "$HOME/.asdf/asdf.sh"
+# . "$HOME/.asdf/asdf.sh"

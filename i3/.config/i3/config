@@ -14,6 +14,8 @@ gaps top 46px
 # set $mod Mod4
 set $mod Mod1
 
+exec --no-startup-id ~/.config/i3/monitors.sh
+
 # Set initial colorscheme based on wal Xresources
 exec_always --no-startup-id wal -t -s -i $(cat ~/.cache/wal/wal)
 # Set up X11 compositor
@@ -70,7 +72,7 @@ bindsym XF86MonBrightnessDown exec --no-startup-id brightnessctl set 5%-
 floating_modifier $mod
 
 # start a terminal
-bindsym $mod+Return exec alacritty
+bindsym $mod+Return exec ghostty 
 
 # kill focused window
 bindsym $mod+Shift+q kill
