@@ -2,14 +2,14 @@
 # Please see https://i3wm.org/docs/userguide.html for a complete reference!
 
 # set gaps, paddings, border
-gaps outer 4
+gaps outer 2
 for_window [all] title_window_icon on
-for_window [all] title_window_icon padding 5px
-for_window [class=".*"] border pixel 3
-default_border pixel 3
+for_window [all] title_window_icon padding 3px
+for_window [class=".*"] border pixel 2
+default_border pixel 2
 title_align center
-gaps inner 10px
-gaps top 46px
+gaps inner 05px
+gaps top 38px
 
 # set $mod Mod4
 set $mod Mod1
@@ -21,7 +21,7 @@ exec_always --no-startup-id wal -t -s -i $(cat ~/.cache/wal/wal)
 # Set up X11 compositor
 exec --no-startup-id picom
 exec --no-startup-id xrdb -merge ~/.Xresources
-exec_always --no-startup-id setxkbmap -option ctrl:nocaps
+exec_always --no-startup-id setxkbmap -layout us -variant intl -option ctrl:nocaps 
 
 # kill any hanging polybar processes and launch polybar
 exec_always killall polybar

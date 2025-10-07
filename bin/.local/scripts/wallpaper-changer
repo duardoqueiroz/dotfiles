@@ -15,3 +15,4 @@ fi
 selected_name=$selected
 
 wal -i $selected_name -s -t 
+feh --bg-fill $selected_name
